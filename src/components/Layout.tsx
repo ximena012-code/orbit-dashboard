@@ -4,7 +4,7 @@ export function Layout() {
   return (
     <div className="app">
       <aside className="side">
-        <div className="logo">Orbit</div>
+        <div className="logo">Orb<span>it</span></div>
         <nav>
           <NavLink to="/" end>Overview</NavLink>
           <NavLink to="/orders">Orders</NavLink>
