@@ -190,7 +190,14 @@ tbody tr:hover { background: rgba(255,255,255,0.02); }
 }
 .detail-grid span { display: block; color: var(--muted); font-size: 0.8rem; margin-bottom: 4px; }
 .hint, .back { color: var(--muted); }
-.form { display: grid; gap: 10px; max-width: 460px; }
+.form {
+  display: grid;
+  gap: 10px;
+  width: min(460px, 100%);
+  margin-inline: auto;
+  justify-self: center;
+  padding: 28px;
+}
 .form label { display: grid; gap: 6px; font-weight: 600; color: var(--muted); }
 .form button {
   cursor: pointer;
